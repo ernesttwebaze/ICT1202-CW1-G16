@@ -1,0 +1,11 @@
+Name:          Ernest Twebaze
+Reg. number:   VU-BAV-2603-2681-DAY
+Role:          Group leader and repository manager
+What I produced:
+1. Created the public repository ICT1202-CW1-G16 and invited all members
+2. Set up project folders (src, design, tests, contributions)
+3. Tagged the final commit cw1-final and built ICT1202_CW1_G16.zip
+4. Hosted all group discussions and helped each member where necessary
+
+My main commits (short commit IDs):
+  a1b2c3d  Set up project folder structure for Group 16
