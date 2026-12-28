@@ -1,0 +1,14 @@
+Group: D-G16 - Case 21 SACCO loans, Version C
+Member: Nalumansi Shifrah
+Reg.no: VU-BCS-2607-2503-DAY
+ Role: Tester + Documenter
+WHAT I DID:
+ tested coder's program with 10 test rows from test data
+complied and ran each row one by one, recorded expected vs actual
+row 0-7: all pass and all totals correct
+Row 3 (my own row): loan 500000, period 13 - rate 16%. interest 80000, fee 20000, Total 600000, PASS
+Row 8-9: logic Pass
+Evidence: tests/row3_Nalumansi.png
+conclusion
+ALL CALCULATIONS ARE CORRECT. 
+
