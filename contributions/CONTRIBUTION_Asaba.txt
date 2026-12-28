@@ -1,0 +1,8 @@
+NAME:ASABA GEORGE GIFT
+REGISTRATION NUMBER:VU-BSF-2607-4848-DAY
+ROLE: Flow chart developer
+
+Participated in discussions with group members to bring the idea of the project to life
+Engaged with my fellow flow chart developer to come up with the flow chart for the project 
+Took part in testing the code to see if the program is error free and works well
+Reviewed the flowchart to ensure that the loan validation, interest rate selection, interest calculation and total repayment followed the correct logical sequence
