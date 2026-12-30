@@ -1,0 +1,20 @@
+MY CONTRIBUTION
+NAME: Amutuhire Anthony
+Reg.No: VU-BCD-2607-3547-DAY
+Role: Coder
+
+My main contribution to Group 16, Case 21 Version C (SACCO Loans), was writing the code for the SACCO Loan Calculator program.
+First, I translated the pseudocode and flowchart into working code. I declared and set all the constants used in the program, including the minimum loan of 100,000 UGX, maximum loan of 10,000,000 UGX, minimum period of 1 month, maximum period of 36 months, the four interest rate bands of 6%, 10%, 16%, and 22%, the processing fee of 20,000 UGX, and the slip number 16021. Using constants made the code easier to read and easier to change if the SACCO changes its rates.
+
+Second, I coded the input section where the program displays the title "SACCO Loan Calculator - Case 21 Version C" and "Group 16", then prompts the Loans Officer to enter the loan amount and the repayment period.
+
+Third, I implemented the validation. I coded the condition to check if the loan amount is not a whole number, or is less than 100,000, or greater than 10,000,000, then the program outputs a rejection message and stops. I did the same validation for the repayment period, checking if it is not a whole number, or is less than 1, or greater than 36 months. This prevents invalid loans from being processed.
+
+Fourth, I coded the selection logic using IF, ELSE IF, and ELSE to assign the correct interest rate. If the period is 6 months or less, the rate is 6%. If it is 12 months or less, the rate is 10%. If it is 24 months or less, the rate is 16%. Otherwise, for 25 to 36 months, the rate is 22%.
+
+Fifth, I coded the processing calculations. I calculated the interest using the formula 
+interest = loan amount * rate / 100, and the total to repay using total To Repay = loan amount + interest + processing fee.
+
+Sixth, I coded the output section to display the SACCO Loan Slip, showing the slip number, loan amount, repayment period, interest rate, interest, processing fee, total to repay, and the summary sentence.
+
+Finally, I ensured the variable names and logic in the code matched the pseudocode and flowchart, then handed over the code to the group member in charge of testing.
