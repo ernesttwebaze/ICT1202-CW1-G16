@@ -1,0 +1,17 @@
+GROUP: G16 - Case 21 SACCO Loans, Version C
+MEMBER: Khamis John Owor Kur
+REG. NO: VU-BCD-2607-5587-DAY
+ROLE:  Analyze + Documenter
+
+
+Tested the SACCO loan calculator program using the 10 test rows from the test data.
+Executed each test case individually and compared expected results against actual program outputs.
+Validated loan amount and repayment-period inputs against the required system limits.
+ Verified the interest-rate selection across all repayment-period bands (6%, 10%, 16%, and 22%).
+Checked calculations for interest, processing fee, total amount to repay, and the final loan-slip output.
+Documented test results and flagged cases that required attention or fixing.
+Collaborated with group members to troubleshoot issues, coordinate tasks, and integrate individual contributions into the final program.
+
+CONTRIBUTION TO THE GROUP:
+I led the testing and documentation effort while supporting teammates during development and integration. I helped ensure that all separate modules worked together smoothly as one functional SACCO loan calculator.
+
