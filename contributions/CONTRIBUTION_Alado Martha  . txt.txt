@@ -1,0 +1,12 @@
+Name: Alado Martha
+Group:D-G16-Case 21 SACCO Loans, Version C
+Registration Number:VU-DIT-2607-1912-DAY
+Role: Problem analyst
+My contribution to the group coursework
+1.studying and understanding the SACCO loan case.
+2.identifying the main problem that the loan SACCO system is intended to solve.
+3.identify the information required from SACCO members, such as loan amount and repayment period.
+4.identify the information the system should produce such as interest and total loan repayment.
+5.identifying the calculations and rules that the program needs to follow.
+6.helping the group understand the problem before moving the program design and coding.
+7.participating in group discussions and sharing ideas about possible solutions. 
