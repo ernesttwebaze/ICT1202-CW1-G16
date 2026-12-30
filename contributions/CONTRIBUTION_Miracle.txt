@@ -1,0 +1,13 @@
+1.Name: kisuule Miracle Emmanuel
+2.Registration Number:  VU-BBC-2607-5391-DAY
+3.Role: flowchat developer
+4.My contribution to the group project.
+5.Participated in group discussions and shared ideas towards solving the programming problem.
+6.Collaborated with the other flowchart designer in designing and developing the program flowchart.
+7.Reviewed the pseudocode developed by other group members to ensure logical correctness.
+8.Contributed to problem-solving and decision-making.
+9.Participated in testing the program to identify errors and verify the expected results.
+10.Reviewed the flowchart to ensure that the loan validation, interest rate selection, interest calculation and total repayment followed the correct logical sequence.
+
+
+ 
