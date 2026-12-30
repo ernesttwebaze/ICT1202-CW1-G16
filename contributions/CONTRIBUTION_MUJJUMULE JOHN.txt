@@ -1,0 +1,19 @@
+Group: D-G16 - Case 21 SACCO Loans, Version C
+Member: Mujjumule John
+Reg. no: VU-BIT-2607-0502-DAY
+Role: Tester + Documenter
+
+WHAT I DID:
+- Tested the SACCO loan calculator program using the 10 test rows from the test data.
+- Ran the test cases one by one and compared the expected results with the actual program outputs.
+- Checked the loan amount and repayment-period inputs against the required limits.
+- Checked the interest-rate selection for the repayment-period bands (6%, 10%, 16% and 22%).
+- Verified the interest, processing fee, total amount to repay and loan-slip output.
+- Recorded the test results and identified cases that needed attention.
+- Worked together with other group members, helping them troubleshoot, coordinate their tasks and combine their contributions so that the project could be completed and brought to life.
+
+CONTRIBUTION TO THE GROUP:
+I supported the testing and documentation work and also assisted other members during development and integration. I helped the team check that the different parts worked together as one SACCO loan calculator project.
+
+CONCLUSION:
+I contributed to testing, documentation and teamwork towards completing the Case 21 SACCO Loans project.
