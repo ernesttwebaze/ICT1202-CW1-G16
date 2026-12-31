@@ -1,0 +1,88 @@
+ICT1202 COURSEWORK ONE
+GROUP 16
+CASE 21, VERSION C
+Topic: SACCO Loans.                    Client: Loans officer of a SACCO
+Problem Statement
+Design a .c program that takes one loan transaction applies the SACCO’s fixed rules and prints a clear loan slip. 
+The program must reject impossible input without printing a slip. 
+Objectives of the Program.
+1. Accept loan amount and repayment period from the user.
+2. Validate both inputs before any calculation.
+3. Select the correct interest rate from the period band,
+4. Calculate interest and total to repay correctly.
+5. Print a slip that matches the expected output exactly.
+
+Scope
+> One transaction per run.
+> All money in whole UGX using int.
+> Interest is FLAT calculated once on the whole loan not month by month.
+
+NB: Interest rate by repayment period band plus a loan processing fee.
+
+Constraints 
+> Loan: UGX 100,000 to UGX 10,000,000
+> Period: 1 to 36 months
+> 1 – 6 months = 6%SSSSS
+> 7 – 12 months = 10%
+> 13 – 24 months = 16%
+> 25 – 36 months =22%
+Processing fee: UGX 20,000 fixed for every loan.
+Total = Loan + Interest + Processing fee
+Interest = Loan * Rate / 100
+Bands are inclusive. 
+> Both ends included i.e 6 is in 6%, 7 is in 10%
+
+IPO Table
+
+Inputs 
+a) Loan amount.
+Valid: UGX 100,000 to UGX 10,000,000
+Rejected: Loan amount is out of range. It must be a whole number from 100,000 to 10,000,000.
+b) Repayment period.
+Valid: 1 to 36 (months)
+  Rejected: Repayment period is out of range; it must be a whole number between 1 to 36.
+  
+  Processing
+a) Validate loan
+If loan < UGX 100,000 OR loan > UGX 10,000,000 then print “Rejected: Loan amount is out of range. It must be a whole number from UGX 100,000 to UGX 10,000,000” then STOP, no slip.
+
+b)  Validate period
+If period < 1 OR period > 36 then print “Rejected: Repayment period is out of range. It must be a whole number from 1 to 36 months” then print STOP, no slip.
+
+
+c) Select rate (if / else if)
+1 – 6 = rate (6)
+7 – 12 = rate (10)
+13 – 24 = rate (16)
+25 – 36 = rate (22)
+
+d) Calculate interest
+Interest = loan * rate / 100
+
+e) Calculate total
+Total = loan + interest + UGX 20,000
+
+Output (SACCO Loan slip)
+> Loan amount (UGX)
+> Repayment period (months)
+> Interest rate (%)
+> Interest (UGX)
+> Processing fee (UGX 20,000)
+Contributors for ICT1202-G16-CW1
+PROBLEM ANALYSISTS
+1. Khamis john…………………………………………………
+2. Alado Martha……………………………………………………
+
+
+ICT1202-G16-CW1
+
+
+
+
+2
+
+
+
+
+
+
