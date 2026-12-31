@@ -1,0 +1,62 @@
+PSEUDOCODE - CASE 21, VERSION C: SACCO LOANS
+Group:  Group 16 (Day Cohort)
+Client: SACCO Loans Officer
+
+    START
+    	SET MIN_LOAN = 100000
+    	SET MAX_LOAN = 10000000
+    	SET MIN_PERIOD = 1
+    	SET MAX_PERIOD = 36
+    	SET RATE_BAND1 = 6
+    	SET RATE_BAND2 = 10
+    	SET RATE_BAND3 = 16
+    	SET RATE_BAND4 = 22
+    	SET PROCESSING_FEE = 20000
+    	SET SLIP_NUMBER = 16021
+
+    	OUTPUT "SACCO Loan Calculator - Case 21 Version C"
+    	OUTPUT "Group 16"
+
+   	OUTPUT "Enter loan amount (UGX):  "
+    	INPUT loanamount
+
+	IF loanamount is not a whole number OR loanamount < MIN_LOAN OR loanamount > MAX_LOAN THEN
+        OUTPUT "Rejected: Loan amount is out of range. It must be a whole number from 100,000 to 10,000,000 UGX."
+        STOP
+    	END IF
+	
+	OUTPUT "Enter repayment period (months):  "
+    	INPUT period
+
+	IF period is not a whole number OR period < MIN_PERIOD OR period > MAX_PERIOD THEN
+        OUTPUT "Rejected: Repayment period is out of range. It must be a whole number from 1 to 36 months."
+        STOP
+    	END IF
+
+	 IF period <= 6 THEN
+        SET rate = RATE_BAND1
+    	ELSE IF period <= 12 THEN
+        SET rate = RATE_BAND2
+    	ELSE IF period <= 24 THEN
+        SET rate = RATE_BAND3
+    	ELSE
+        SET rate = RATE_BAND4
+    	END IF
+
+	SET Interest = loanamount * rate / 100
+    	SET totaltoRepay = loanamount + interest + PROCESSING_FEE
+
+	
+    	OUTPUT "----------- SACCO LOAN SLIP -----------"
+    	OUTPUT "Slip number: ", SLIP_NUMBER
+    	OUTPUT "Loan amount (UGX): ", loanamount
+    	OUTPUT "Repayment period (months): ", period
+    	OUTPUT "Interest rate (%): ", rate
+    	OUTPUT "Interest (UGX): ", interest
+    	OUTPUT "Processing fee (UGX): ", PROCESSING_FEE
+    	OUTPUT "Total to repay (UGX): ", totaltoRepay
+    	OUTPUT "Summary: You borrowed ", loanamount, " UGX for ", period, " months at ", rate, "% interest."
+
+   END
+
+    
