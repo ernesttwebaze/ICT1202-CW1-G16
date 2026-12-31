@@ -1,0 +1,10 @@
+NAME:BULIMO PETER
+REGISTRATION NUMBER:VU-BSF-2607-4525-DAY
+ROLE:PSEUODOCODE WRTITER2
+GROUP 16
+ROLE:PSEUODOCODE WRITTER FOR OUR PROJECT SACCO LOAN CALCULATOR.
+I wrote the pseudcode for our program wereby the program accepts the input (INPUT)to talk to the computer and out put to display to the user(OUTPUT). Our program follows sutten conditions were by if one puts the loan amount out of the scoop range(<100000 OR 10000000>) Then the calculater will display Rejected and No slip is printed.
+But if the loan amount is in the range, then the computer will have to follow the ELSE options in the code.
+The program will also have the repay loan option wereby the computer will have to to calculate the TOTAL TO REPAY AS Loan amount+interst+processing fee the out put the rest for the user. 
+
+
