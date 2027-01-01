@@ -1,0 +1,10 @@
+NAME:                     ESAETE BETTY 
+REG NUMBER:     VU-BIT-2607-5375-DAY
+GROUP:                    16
+CASE:                        21-VERSION C, SACCO LOANS 
+MY ROLE:                PSEUDOCODE WRITTER
+CONTRIBUTION:  Writing the pseudocode for our SACCO LOAN calculator.
+I studied the case rules and identified the two inputs which are loan amount and the repayment period in months. I also noted the valid ranges: loan amount 100,000 to 10,000,000 UGX and repayment period from 1 to 36 months.
+I wrote the pseudocode using the course keywords START, INPUT, IF, ELSE, END IF, OUTPUT, and END. I stored the processing fee of 20,000 UGX and the interest rates of 6% ,10%,16%, and 22% as named constants.
+In my pseudocode, the program first checks if the loan amount is valid. if its not valid, it prints a rejection message and no slip is printed. If it is valid, it then checks the repayment period. After that, it selects the correct interest rate depending on the repayment period band, calculates the interest and calculates the total amount to repay.
+I shared the pseudocode with my group members so that the flowchart and the program code follow the same logic.
